@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [PeopleSearch.im](https://peoplesearch.im/developers) - B2B people search, LinkedIn enrichment, and live SMTP-verified work emails ($0.01-$0.05/call via MPP on Tempo USDC.e and x402 on Base USDC; OpenAPI + Bazaar discovery, 92/100 Datacircle accuracy).
 
 ### Proxied via Tempo
 
