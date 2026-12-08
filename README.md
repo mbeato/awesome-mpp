@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [EmpirioLabs AI](https://empiriolabs.ai) - Unified AI model API (chat, image, video, audio, OCR), GPU Cloud, Hosted Agents, and remote MCP server with dual-protocol MPP (`evm/charge`) and x402 v2 Base mainnet USDC prepaid credits (`POST https://api.empiriolabs.ai/v1/x402/credits`, $5 to $1,900 USD), zero-signup wallet onboarding, SIGN-IN-WITH-X API key management, and PDF invoices. ([OpenAPI](https://api.empiriolabs.ai/openapi.json) | [Docs](https://docs.empiriolabs.ai/billing-credits#x402-payments))
 
 ### Proxied via Tempo
 
