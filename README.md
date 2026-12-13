@@ -247,6 +247,7 @@ Available through Tempo's MPP proxy at mpp.tempo.xyz -- pay with any MPP method:
 - [tomopay-gateway](https://github.com/QuinnYates/tomopay-gateway) - Payment gateway for MCP servers to monetize tools with one wrapper.
 - [402index-mcp-server](https://github.com/ryanthegentry/402index-mcp-server) - MCP server for 402 Index with discovery across 15,000+ paid API endpoints.
 - [agentpay-mcp](https://github.com/up2itnow0822/agentpay-mcp) - Non-custodial x402 MCP payment layer for AI agents.
+- [holosol-adapters](https://github.com/staccDOTsol/holosol-adapters) - Open-source x402 MCP adapters and live Streamable HTTP servers (`holosol.xyz/mcp`, `ftl.holosol.xyz/mcp`) for zero-API-key Solana + 13 EVM JSON-RPC and 78 Solana DeFi endpoints paid per call in USDC.
 
 ### Applications
 
