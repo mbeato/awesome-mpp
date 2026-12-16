@@ -338,6 +338,7 @@ Available through Tempo's MPP proxy at mpp.tempo.xyz -- pay with any MPP method:
 - [payment-sdk](https://github.com/FinAegis/payment-sdk) - Zelta Payment SDK — transparent x402 and MPP payment handling for PHP (auto-synced mirror of packages/zelta-sdk in core-banking-prototype-laravel).
 - [agent-gateway](https://github.com/tangle-network/agent-gateway) - X402 + MPP + API-key payment gateway middleware for Tangle agent APIs.
 - [agent-payment-protocols](https://github.com/Custena/agent-payment-protocols) - A neutral landscape analysis of AI agent payment protocols (x402, MPP, L402, Google AP2, Visa TAP + ICC, Mastercard Agent Pay, Amex ACE, Google/Shopify UCP, OpenAI ACP, and others). Maintained by Gene.
+- [Openfort MPP Recipe](https://www.openfort.io/docs/recipes/mpp) - Integration recipe for giving an AI agent its own policy-bound Openfort company wallet to pay for HTTP services autonomously with MPP on Tempo.
 ## Tempo Blockchain
 
 The payments infrastructure powering MPP:
