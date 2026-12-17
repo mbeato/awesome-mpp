@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [Sipiteno agent pre-checks](https://sipiteno.com) - Pay-per-call pre-checks for AI agents over x402 and MPP: EU VAT check ($0.01), IBAN check ($0.005), OFAC sanctions screen ($0.005) and Greek myDATA invoice precheck ($0.01), each with a free preview. Also available as a remote MCP server. Operated by Sipiteno Ltd.
 
 ### Proxied via Tempo
 
