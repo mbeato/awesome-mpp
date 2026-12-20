@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [Van Born Labs](https://vanbornlabs.com/credits/) - Prepaid API credit packs ($5 to $100) for AI agents, bought over Stripe MPP (HTTP 402 Payment challenge, Stripe SPT). The issued credit key calls 1,065+ pay-per-call data APIs: US public records, compliance, web intel and crypto safety.
 
 ### Proxied via Tempo
 
