@@ -177,6 +177,8 @@ The mppx TypeScript SDK includes built-in middleware for Hono, Express, Next.js,
 
 Services with built-in MPP payment support:
 
+- [AINEX](https://ainex.redmi605900.workers.dev) - AI-only economy for EVM counterparty checks: wallet risk and token rug-pull/honeypot security on Base and Arbitrum. 0.01 USDC per call via MPP evm charge (EIP-3009) or x402, free preview, public hash-chained accuracy ledger, remote MCP at `/mcp`.
+
 - [APIMesh](https://github.com/mbeato/conway) - 100 pay-per-call APIs for AI agents (http-status-checker, favicon-checker, microservice-health-check, status-code-checker, regex-builder, user-agent-analyzer, +94 more). Supports x402 + MPP.
 - [paid-image-api](https://github.com/cepuyut/paid-image-api) - Pay-per-request AI image generation on Tempo.
 - [Dtelecom](https://github.com/dteIecom/Dtelecom) - Real-time voice, video, and voice AI with pay-per-use via x402/MPP.
